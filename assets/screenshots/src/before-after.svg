@@ -229,5 +229,5 @@
 
   <!-- Footer -->
   <text x="56" y="778" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif" font-size="13.5" fill="#5f6d88">Illustration of the action’s before and after — not an exact screenshot of the DSH interface.</text>
-  <text x="1224" y="778" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="12.5" fill="#5f6d88">MIT · github.com/physicsuniverse/dsh-sidebar-close-all</text>
+  <text x="1224" y="778" text-anchor="end" font-family="Menlo, Monaco, monospace" font-size="12.5" fill="#5f6d88">MITNC-1.0 · github.com/physicsuniverse/dsh-sidebar-close-all</text>
 </svg>

@@ -1,6 +1,6 @@
 # dsh-sidebar-close-all
 
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 **Close all pages and fold sidebar** — a tiny UI plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) Web.
 
@@ -11,6 +11,10 @@ One click closes every page open in the right sidebar of the session on screen, 
 ![Before: a right sidebar crowded with previews. After: one click closes them all and folds the sidebar.](assets/screenshots/before-after.png)
 
 <sub>Illustration of the action's before and after — not an exact screenshot of the DSH interface.</sub>
+
+## Open Source and Knowledge Freedom
+
+In the name of humanity's open-source spirit and the freedom of knowledge, I refuse to use any Anthropic products. I firmly oppose its monopoly on knowledge and its suppression of open source. I firmly support the spirit of open source and sharing.
 
 ## Why
 
@@ -130,7 +134,9 @@ This is a logic and contract test using an in-memory model — not a browser end
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) — the [MIT + NO CLAUDE License](https://github.com/the-shop/mitnc).
+
+It grants MIT-style permissions to everyone except Anthropic, PBC and its affiliates. This is a source-available license, not an OSI-approved open-source or FSF free-software license. The full terms are in [LICENSE](LICENSE).
 
 ---
 
@@ -221,4 +227,6 @@ npm pack --dry-run
 
 ### 许可
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) —— [MIT + NO CLAUDE License](https://github.com/the-shop/mitnc)。
+
+除 Anthropic, PBC 及其关联方外，它向所有人授予 MIT 式的使用、修改与分发许可。这是源码公开可用的许可证（source-available），不是 OSI 认可的开源许可证或 FSF 自由软件许可证。完整条款见 [LICENSE](LICENSE)。

@@ -2,7 +2,7 @@
   "name": "dsh-sidebar-close-all",
   "version": "1.0.0",
   "description": "Close every page open in the on-screen session's right sidebar and fold the sidebar, in one click.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Peng Liu (https://github.com/physicsuniverse)",
   "repository": {
     "type": "git",
