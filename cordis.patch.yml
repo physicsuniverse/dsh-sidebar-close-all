@@ -1,0 +1,7 @@
+# Close all pages and fold the right sidebar.
+# The Host row is a passive carrier: it has no services, routes or file access.
+# Its only job is to put this package's `dsh.client` row (client.js) into the
+# Web boot graph. All behaviour lives in the browser half.
+- insert:
+    - id: dsh-sidebar-close-all
+      name: dsh-sidebar-close-all

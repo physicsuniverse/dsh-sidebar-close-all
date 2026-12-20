@@ -1,0 +1,63 @@
+{
+  "name": "dsh-sidebar-close-all",
+  "version": "1.0.0",
+  "description": "Close every page open in the on-screen session's right sidebar and fold the sidebar, in one click.",
+  "license": "MIT",
+  "author": "Peng Liu (https://github.com/physicsuniverse)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/physicsuniverse/dsh-sidebar-close-all.git"
+  },
+  "homepage": "https://github.com/physicsuniverse/dsh-sidebar-close-all#readme",
+  "bugs": {
+    "url": "https://github.com/physicsuniverse/dsh-sidebar-close-all/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "sidebar",
+    "tabs",
+    "ui"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "scripts": {
+    "test": "node tests/client-harness.mjs"
+  },
+  "devDependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar-files",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
+      ]
+    }
+  }
+}

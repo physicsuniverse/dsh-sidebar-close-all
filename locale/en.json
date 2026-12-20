@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Close all pages and fold sidebar",
+    "description": "Adds a close-all action to the right sidebar. Look for the X-and-right-chevron icon in a document preview header or the Files header, or for \"Close all pages and fold sidebar\" in any tab's … menu. Clicking it closes every page open in the on-screen session's right sidebar (docked or floating) and then folds the sidebar. Other sessions are untouched. If DSH keeps a guide that is the sole docked page, the sidebar still folds."
+  }
+}
